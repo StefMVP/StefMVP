@@ -10,7 +10,7 @@
 | Tool | What it is |
 | :--- | :--- |
 | [folio](https://github.com/StefMVP/folio) | Fast, local Obsidian replacement: plain Markdown, Kanban, tables, HTML reports, and an HTTP API in one Rust binary. |
-| [fleet](https://github.com/StefMVP/fleet) | Multi-machine job runner and agent scheduler across your own Linux boxes. |
+| [fleet](https://github.com/StefMVP/fleet) | Multi-machine sandboxed job runner and agent scheduler across your own Linux boxes. |
 | [land](https://github.com/StefMVP/land) | Fast local merge queue with enforced quality checks that lands commits straight onto main. |
 | [design](https://github.com/StefMVP/design) | Browser linter that checks live UI and HTML reports against your taste rules. |
 | [repo-guard](https://github.com/StefMVP/repo-guard) | Git hooks and gh wrapper that keep secrets, private names, and local paths off GitHub. |
