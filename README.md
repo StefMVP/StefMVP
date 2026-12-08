@@ -14,6 +14,7 @@
 | [land](https://github.com/StefMVP/land) | Fast local merge queue with enforced quality checks that lands commits straight onto main. |
 | [design](https://github.com/StefMVP/design) | Browser linter that checks live UI and HTML reports against your taste rules. |
 | [repo-guard](https://github.com/StefMVP/repo-guard) | Git hooks and gh wrapper that keep secrets, private names, and local paths off GitHub. |
+| [file-sweep](https://github.com/StefMVP/file-sweep) | Safety-first disk auditor and cleaner for Linux git worktrees, build caches, and temp files. |
 | [herdr-mobile](https://github.com/StefMVP/herdr-mobile) | Tailscale phone app for live Herdr terminals, voice dispatch, and reading reports. |
 | [x-likes-exporter](https://github.com/StefMVP/x-likes-exporter) | Daily sync of X likes and bookmarks to local files for vault intake and ranking. |
 | [slack-read](https://github.com/StefMVP/slack-read) | Read-only Slack CLI for coding agents and scripts with one scoped bot token. |
