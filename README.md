@@ -15,7 +15,8 @@
 | [design](https://github.com/StefMVP/design) | Browser linter that checks live UI and HTML reports against your taste rules. |
 | [repo-guard](https://github.com/StefMVP/repo-guard) | Git hooks and gh wrapper that keep secrets, private names, and local paths off GitHub. |
 | [file-sweep](https://github.com/StefMVP/file-sweep) | Disk auditor and safe cleaner for Linux git worktrees, build caches, and temp files. |
-| [herdr-mobile](https://github.com/StefMVP/herdr-mobile) | Tailscale phone app for live Herdr terminals, voice dispatch, and reading reports. |
+| [herdr-mods](https://github.com/StefMVP/herdr-mods) | Native UI mods, Clean Reader, minimal layout, and Rust sync CLI for Herdr desktop. |
+| [herdr-mobile](https://github.com/StefMVP/herdr-mobile) | Tailscale phone app for live Herdr terminals, Clean Reader, voice dispatch, and reading reports. |
 | [x-likes-exporter](https://github.com/StefMVP/x-likes-exporter) | Daily sync of X likes and bookmarks to local files for vault intake and ranking. |
 | [slack-read](https://github.com/StefMVP/slack-read) | Read-only Slack CLI for coding agents and scripts with one scoped bot token. |
 
